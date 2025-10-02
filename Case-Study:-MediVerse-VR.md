@@ -2,8 +2,8 @@
 
 ![VR in Medical training](https://nipsapp.com/wp-content/uploads/2025/09/medivr.webp)
 
-Imagine if doctors could learn surgery the same way gamers learn new levels in a video game — safe, repeatable, and immersive.  
-That’s the idea behind **MediVerse VR**, a project developed by NipsApp.  
+Imagine if doctors could learn surgery the same way gamers learn new levels in a video game safe, repeatable, and immersive.  
+That’s the idea behind **MediVerse VR**, a project developed by NipsApp Game Studios.  
 
 [MediVerse VR](https://nipsapp.com/vr-medical-education-case-study/) is a **medical simulation platform** that helps surgeons and trainees practice complex operations in a **virtual hospital**. Instead of using costly labs or working on real patients, learners can put on a headset, grab VR controllers, and dive straight into a lifelike surgical experience.  
 
