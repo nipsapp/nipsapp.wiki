@@ -43,7 +43,7 @@ Teachers and students can **work together** in the same VR operating room. It’
 Learners can peel away skin, muscle, and bone layers to explore the human body in 3D. This makes understanding anatomy much easier.  
 
 ### 6. Scalable Training  
-A single VR platform can train hundreds of students — no need for expensive labs or equipment.  
+A single VR platform can train hundreds of students no need for expensive labs or equipment.  
 
 ---
 
@@ -69,7 +69,7 @@ To bring MediVerse VR to life, NipsApp used a mix of advanced game and simulatio
 MediVerse VR shows how **gaming technology and medicine can work together**.  
 By turning surgery practice into an interactive VR experience, doctors and students can train better, faster, and safer.  
 
-This project is more than just software — it’s a new way to shape the future of medical education.  
+This project is more than just software it’s a new way to shape the future of medical education.  
 
 ---
 
