@@ -1,5 +1,5 @@
 # Case Study: Cyber Campus – The Metaverse School by NipsApp Game Studios  
-
+![metaverse education](https://nipsapp.com/wp-content/uploads/2025/09/schooll.webp)
 ##  Introduction  
 Cyber Campus is a virtual school created by **NipsApp Game Studios**. It is designed to help students and teachers meet, learn, and interact inside a 3D digital world. Instead of only watching video classes, students can walk around as avatars, talk to classmates, and explore different parts of a campus.  
 
