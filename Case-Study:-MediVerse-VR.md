@@ -1,20 +1,22 @@
 # Case Study: MediVerse VR – Practicing Surgery in Virtual Reality  
 
+![VR in Medical training](https://nipsapp.com/wp-content/uploads/2025/09/medivr.webp)
+
 Imagine if doctors could learn surgery the same way gamers learn new levels in a video game — safe, repeatable, and immersive.  
 That’s the idea behind **MediVerse VR**, a project developed by NipsApp.  
 
-MediVerse VR is a **medical simulation platform** that helps surgeons and trainees practice complex operations in a **virtual hospital**. Instead of using costly labs or working on real patients, learners can put on a headset, grab VR controllers, and dive straight into a lifelike surgical experience.  
+[MediVerse VR](https://nipsapp.com/vr-medical-education-case-study/) is a **medical simulation platform** that helps surgeons and trainees practice complex operations in a **virtual hospital**. Instead of using costly labs or working on real patients, learners can put on a headset, grab VR controllers, and dive straight into a lifelike surgical experience.  
 
 ---
 
-## 🎯 The Challenge  
+##  The Challenge  
 - Traditional surgical training is **expensive** and needs physical labs, cadavers, or specialized tools.  
 - Students only get a **limited number of practice chances** before working on real patients.  
 - Hospitals wanted a **safer, scalable, and cost-effective way** to teach surgery.  
 
 ---
 
-## 💡 The Solution – MediVerse VR  
+##  The Solution – MediVerse VR  
 NipsApp designed MediVerse VR to be:  
 - **Safe** – no risk to patients.  
 - **Immersive** – students feel like they are in a real operating room.  
@@ -23,7 +25,7 @@ NipsApp designed MediVerse VR to be:
 
 ---
 
-## 🔑 Key Features  
+##  Key Features  
 
 ### 1. Realistic Surgical Procedures  
 Step-by-step simulations of both common and complex surgeries. Each action feels precise, just like in real life.  
@@ -45,7 +47,7 @@ A single VR platform can train hundreds of students — no need for expensive la
 
 ---
 
-## ⚙️ Technology Stack  
+##  Technology Stack  
 
 To bring MediVerse VR to life, NipsApp used a mix of advanced game and simulation tools:  
 
@@ -56,14 +58,14 @@ To bring MediVerse VR to life, NipsApp used a mix of advanced game and simulatio
 
 ---
 
-## 📈 The Results  
+##  The Results  
 - Students learned surgical steps **45% faster** than with traditional methods.  
 - Hospitals cut training costs by **50%**.  
 - Instructors reported that students felt **more confident** before doing real surgeries.  
 
 ---
 
-## 🚀 Why It Matters  
+##  Why It Matters  
 MediVerse VR shows how **gaming technology and medicine can work together**.  
 By turning surgery practice into an interactive VR experience, doctors and students can train better, faster, and safer.  
 
@@ -71,7 +73,7 @@ This project is more than just software — it’s a new way to shape the future
 
 ---
 
-## ✨ Takeaway  
+##  Takeaway  
 NipsApp combined **game design + medical knowledge** to create MediVerse VR.  
 It proves that learning doesn’t always need labs, cadavers, or expensive equipment. Sometimes, all you need is a VR headset and smart software.  
 
